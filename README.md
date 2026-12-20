@@ -27,3 +27,9 @@ The task definitions identify the `Microsoft\Windows\SoftwareProtectionPlatform`
 If you decide the files are appropriate for your system, open Task Scheduler, select the `Microsoft\Windows\SoftwareProtectionPlatform` task folder, and use **Import Task** for only the missing task. Review the task name, path, and triggers before saving. Task registration can depend on Windows version and system permissions; stop if Windows reports an access or compatibility error rather than bypassing it.
 
 After import, verify that the task appears in the expected folder and inspect its history and subsequent `Security-SPP` events. If the result is worse, remove only the task you imported or restore the backup you made; do not delete or replace unrelated system tasks.
+
+## License / Lisans
+
+The README text is released under CC0 1.0 (public domain). The XML files are exports of Windows' own scheduled-task definitions; they belong to Microsoft and are shared here only to help restore missing tasks.
+
+README metni CC0 1.0 ile kamu malına bırakılmıştır. XML dosyaları Windows'un kendi zamanlanmış görev tanımlarının dışa aktarımıdır; Microsoft'a aittir ve burada yalnızca eksik görevleri geri yüklemeye yardım için paylaşılır.
